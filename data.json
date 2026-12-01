@@ -2713,7 +2713,7 @@
   "id": "2026-11-28",
   "weekOf": "2026-11-28",
   "generatedAt": "2026-11-27T18:45:00Z",
-  "weather": "Rain Tue (~14 mm), then mostly dry, 15–22°C",
+  "weather": "Mild, 15–20°C · on-and-off showers",
   "headline": "Dry, mild week: net the peaches, beat the bugs, water by feel.",
   "alerts": [
    {
@@ -2769,8 +2769,8 @@
     "level": "risk",
     "plantId": "hydrangea",
     "title": "Water by feel, not by the clock",
-    "text": "A good soak of rain is due Tuesday (about 14 mm), then mostly dry and mild through the weekend.",
-    "action": "Skip watering Tuesday and Wednesday. From Thursday, finger-test 5 cm and water deeply when dry: small pots, strawberries and seedlings every 1–2 days; other pots every 2–3 days; trees once a week."
+    "text": "Rain today, then mild with patchy showers on and off through the week (around 17–20°C).",
+    "action": "Skip watering tomorrow. After that, finger-test 5 cm and water deeply only when dry; showers may do most of the work. Check covered pots, the shade house and indoor plants separately."
    },
    {
     "id": "a7",
