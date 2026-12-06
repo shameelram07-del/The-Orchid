@@ -2713,7 +2713,7 @@
   "id": "2026-12-05",
   "weekOf": "2026-12-05",
   "generatedAt": "2026-12-04T18:45:00Z",
-  "weather": "Warm, 17–23°C · drizzle possible Sun–Tue",
+  "weather": "Warm, 15–25°C · drizzle most days",
   "headline": "Summer feed for the citrus, nets on the peach, moth traps up.",
   "alerts": [
    {
@@ -2785,8 +2785,8 @@
     "level": "risk",
     "plantId": "hydrangea",
     "title": "Water by feel, not by the clock",
-    "text": "Warm (up to about 23°C), mostly dry Saturday, with drizzle possible Sunday to Tuesday.",
-    "action": "Finger-test 5 cm: small pots, strawberries and seedlings every 1–2 days; other pots every 2–3 days; trees once a week. Skip after real rain."
+    "text": "Warm and muggy (up to about 24–26°C) with light drizzle most days; drizzle rarely soaks pots.",
+    "action": "Finger-test 5 cm: small pots, strawberries and seedlings daily on the warm days; other pots every 2 days; trees a deep soak if no proper rain by Thursday. Drizzle won’t reach covered pots or the shade house."
    },
    {
     "id": "a9",
