@@ -2713,7 +2713,7 @@
   "id": "2026-12-12",
   "weekOf": "2026-12-12",
   "generatedAt": "2026-12-11T18:45:00Z",
-  "weather": "Dry, 13–25°C to Tue · storms/rain Wed",
+  "weather": "Muggy, 19–25°C · showers, storms Fri",
   "headline": "Tie down before Saturday’s storms, then water well in the dry spell.",
   "alerts": [
    {
@@ -2785,17 +2785,17 @@
     "level": "risk",
     "plantId": null,
     "art": "lemon",
-    "title": "Thunderstorms likely Wednesday",
-    "text": "Showers or thunderstorms with 6–19 mm of rain are forecast for Wednesday 16 Dec, then showers Thu–Fri.",
-    "action": "Check that tomatoes, beans and bitter melon are still tied on after Saturday; move light pots out of the wind Tuesday night."
+    "title": "Thunderstorms likely Friday",
+    "text": "Showers Wed–Thu, then thunderstorms with up to 14 mm of rain on Friday 18 Dec, easing to drizzle Saturday.",
+    "action": "Check ties on tomatoes, beans and bitter melon Thursday evening; move light pots and the rose cuttings out of the wind."
    },
    {
     "id": "a11",
     "level": "risk",
     "plantId": "hydrangea",
     "title": "Water by feel, not by the clock",
-    "text": "Mostly dry and warm Sunday to Tuesday (up to 25°C Tue), then 6–19 mm of rain likely Wednesday.",
-    "action": "Finger-test 5 cm and water deeply when dry: seedlings, strawberries and small pots daily; all pots on Tuesday (25°C). Trees: deep soak Sunday or Monday. Skip Wednesday if the rain arrives."
+    "text": "Warm and muggy (19–25°C) with light showers Wednesday and drizzle Thursday (only 3–5 mm), then up to 14 mm Friday.",
+    "action": "Finger-test 5 cm: light showers won’t soak pots, so keep watering seedlings, strawberries and small pots daily when dry. Trees: no extra water needed if Friday’s rain arrives; skip pots the day after a proper soak."
    }
   ],
   "checkups": [
