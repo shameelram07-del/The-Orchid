@@ -2399,7 +2399,7 @@
    "spot": "Back garden, by the fence",
    "about": "A glossy-leaved small tree with coppery new growth and fluffy white flowers, now in bud. The yellow fruit is sweeter and milder than the red.",
    "watch": "Guava moth grubs in the fruit, and birds once it ripens. Pull up any seedlings, as it self-seeds easily.",
-   "next": "Water deeply while it sets fruit; hang a guava moth trap in December.",
+   "next": "Water deeply while it sets fruit; keep the guava moth trap up.",
    "addedAt": "2026-11-18T10:02:00Z",
    "pick": "Fully yellow and soft. Eat fresh or make jam.",
    "health": {
@@ -2710,11 +2710,11 @@
   }
  ],
  "week": {
-  "id": "2026-12-12",
-  "weekOf": "2026-12-12",
-  "generatedAt": "2026-12-11T18:45:00Z",
+  "id": "2026-12-19",
+  "weekOf": "2026-12-19",
+  "generatedAt": "2026-12-18T18:45:00Z",
   "weather": "Mild, 15–24°C · showers, windy Sun–Mon",
-  "headline": "Tie down before Saturday’s storms, then water well in the dry spell.",
+  "headline": "Tie down for the wind, pick ripe fruit, plan Christmas watering.",
   "alerts": [
    {
     "id": "a1",
@@ -2757,30 +2757,6 @@
     "action": "Pull them while small, roots and all."
    },
    {
-    "id": "a6",
-    "level": "risk",
-    "plantId": "waterfall-lemon",
-    "title": "Summer citrus feed due now",
-    "text": "The lemon, orange and mandarin are carrying young fruit through summer.",
-    "action": "If not done yet: citrus food plus 1 tbsp Epsom salts in 10 L water (lemon), watered in well after Saturday’s rain."
-   },
-   {
-    "id": "a7",
-    "level": "risk",
-    "plantId": "peach",
-    "title": "Nets on the peach now",
-    "text": "Birds strike fast once the fruit starts colouring.",
-    "action": "Net on now if it isn’t already; tuck the edges in so birds can’t get under."
-   },
-   {
-    "id": "a8",
-    "level": "risk",
-    "plantId": "feijoa",
-    "title": "Guava moth season",
-    "text": "Feijoa and guavas are flowering and setting fruit.",
-    "action": "Hang guava moth traps in the feijoa and both cherry guavas; swap the lure every 6 weeks."
-   },
-   {
     "id": "wx",
     "level": "risk",
     "plantId": null,
@@ -2796,6 +2772,30 @@
     "title": "Water by feel, not by the clock",
     "text": "Mild (15–24°C) with showers Saturday to Monday, about 3–5 mm a day; wind dries pots faster than you’d think.",
     "action": "Finger-test 5 cm: showers rarely soak pots, so check seedlings, strawberries and small pots daily and water deeply when dry. Trees need nothing extra after Friday’s rain. Skip watering the day after a proper soak."
+   },
+   {
+    "id": "a8",
+    "level": "risk",
+    "plantId": "feijoa",
+    "title": "Guava moth season",
+    "text": "Feijoa and guavas are setting fruit, and moths are flying.",
+    "action": "Keep the traps hanging; pick up and bin any fallen fruit so grubs don’t breed."
+   },
+   {
+    "id": "a12",
+    "level": "risk",
+    "plantId": "strawberry",
+    "title": "Christmas watering",
+    "text": "Pots dry out fast over a busy week or a few days away.",
+    "action": "If you’ll be out, group pots together in shade, give everything a deep soak the morning you leave, and ask a neighbour to check the small pots."
+   },
+   {
+    "id": "a9",
+    "level": "risk",
+    "plantId": "bromeliads",
+    "title": "Clivias in the sun",
+    "text": "They’re sun-scorched and the summer sun keeps getting stronger.",
+    "action": "Shade cloth over summer, or move potted ones into shade."
    }
   ],
   "checkups": [
@@ -2805,24 +2805,24 @@
     "shoot": "The whole plant, plus the newest leaves at the top."
    },
    {
-    "plantId": "curry-leaf",
-    "why": "Checking the soapy-water spray is beating the scale and sooty mould.",
-    "shoot": "The underside of a few leaves and one stem, close up."
+    "plantId": "rubber-plant",
+    "why": "Checking for new buds on the stems you trimmed.",
+    "shoot": "The top of the plant and one cut stem, close up."
    },
    {
-    "plantId": "gardenias",
-    "why": "Yellow leaves were showing; checking the feed has greened them up.",
-    "shoot": "A few of the yellowest leaves, top and underside."
+    "plantId": "coral-rose",
+    "why": "Black spot spreads in showery weather.",
+    "shoot": "Lower leaves, top and underside."
    },
    {
-    "plantId": "bromeliads",
-    "why": "The clivias were sun-scorched and summer sun is stronger now.",
-    "shoot": "The worst-scorched clump and where it sits in the afternoon."
+    "plantId": "waterfall-lemon",
+    "why": "Seeing if the yellow leaves have greened up after the summer feed.",
+    "shoot": "A few of the yellowest leaves."
    },
    {
-    "plantId": "apple",
-    "why": "Leaf roller and aphids often come back on new growth.",
-    "shoot": "The newest shoot tips, close up."
+    "plantId": "anthuriums",
+    "why": "Checking they’ve recovered since moving off the heat pump.",
+    "shoot": "Both plants, plus any brown-edged leaves."
    }
   ],
   "tasks": [
@@ -2866,7 +2866,7 @@
     "plantId": "cuttings",
     "section": "succulents",
     "tag": "Water",
-    "text": "Light water when the mix is dry; shelter the pots from Saturday’s wind."
+    "text": "Light water when the mix is dry; shelter the pots from Sunday’s wind."
    },
    {
     "id": "w7",
@@ -2957,7 +2957,7 @@
     "plantId": "strawberry",
     "section": "fruit",
     "tag": "Harvest",
-    "text": "Pick every 2 days once fully red; pick before Saturday’s rain so they don’t split or rot."
+    "text": "Pick every 2 days once fully red; remove any that go soft or mouldy in the showers."
    },
    {
     "id": "w20",
@@ -2978,7 +2978,7 @@
     "plantId": "tomatoes",
     "section": "herbs",
     "tag": "Tie",
-    "text": "Tie in all new growth before Saturday’s storms; pinch out side shoots."
+    "text": "Tie in all new growth before Sunday’s wind; pinch out side shoots."
    },
    {
     "id": "w23",
@@ -3020,14 +3020,14 @@
     "plantId": "beans",
     "section": "herbs",
     "tag": "Train",
-    "text": "Check the vines are secure on the fence before Saturday’s wind."
+    "text": "Check the vines are secure on the fence before Sunday’s wind; pick pods young."
    },
    {
     "id": "w29",
     "plantId": "bitter-melon",
     "section": "herbs",
     "tag": "Train",
-    "text": "Tie the vine firmly onto the trellis before Saturday; weed the pot."
+    "text": "Tie the vine firmly onto the trellis before Sunday; weed the pot."
    },
    {
     "id": "w30",
@@ -3083,21 +3083,21 @@
     "plantId": "stargazer-lilies",
     "section": "flowers",
     "tag": "Water",
-    "text": "Stake tall stems before Saturday’s storms; keep the soil moist."
+    "text": "Stake tall stems before the wind; cut a few for Christmas."
    },
    {
     "id": "w38",
     "plantId": "gardenias",
     "section": "flowers",
-    "tag": "Feed",
-    "text": "Feed with azalea or gardenia food to green up the yellow leaves."
+    "tag": "Water",
+    "text": "Water at the base only; check new leaves are greening up."
    },
    {
     "id": "w39",
     "plantId": "hibiscus",
     "section": "flowers",
-    "tag": "Feed",
-    "text": "Feed now the new shoots are coming."
+    "tag": "Tidy",
+    "text": "Deadhead spent flowers; water in dry spells."
    },
    {
     "id": "w40",
@@ -3264,8 +3264,8 @@
     "id": "w63",
     "plantId": "ixora",
     "section": "flowers",
-    "tag": "Feed",
-    "text": "Feed with azalea food as it warms up."
+    "tag": "Water",
+    "text": "Water when the top few cm is dry; keep out of the wind."
    },
    {
     "id": "w64",
@@ -3292,8 +3292,8 @@
     "id": "w67",
     "plantId": "waterfall-lemon",
     "section": "fruit",
-    "tag": "Feed",
-    "text": "If not done yet: citrus food plus 1 tbsp Epsom salts in 10 L water, after Saturday’s rain."
+    "tag": "Water",
+    "text": "Fed for summer: next feed late February. Water deeply when the top 5 cm is dry."
    },
    {
     "id": "w68",
@@ -3306,8 +3306,8 @@
     "id": "w69",
     "plantId": "orange",
     "section": "fruit",
-    "tag": "Feed",
-    "text": "If not fed yet, citrus food after Saturday’s rain; water in well."
+    "tag": "Weed",
+    "text": "Fed for summer: next feed late February. Pull weeds from under the canopy."
    },
    {
     "id": "w70",
@@ -3320,8 +3320,8 @@
     "id": "w71",
     "plantId": "mandarin",
     "section": "fruit",
-    "tag": "Feed",
-    "text": "If not fed yet, citrus food after Saturday’s rain; water in well."
+    "tag": "Check",
+    "text": "Fed for summer: next feed late February. Leave the young fruit to grow."
    },
    {
     "id": "w72",
@@ -3334,8 +3334,8 @@
     "id": "w73",
     "plantId": "peach",
     "section": "fruit",
-    "tag": "Net",
-    "text": "Check the bird net is on and tucked in; birds go for colouring fruit."
+    "tag": "Harvest",
+    "text": "Keep the net tucked in; start tasting once fruit gives slightly near the stalk."
    },
    {
     "id": "w74",
@@ -3394,11 +3394,11 @@
     "text": "Deep soak Sunday or Monday while the fruit grows."
    }
   ],
-  "nextTitle": "Before Christmas",
+  "nextTitle": "Christmas to New Year",
   "next": [
-   "Rose cuttings: start gentle tug-tests from about 20 December.",
-   "Peach: pick when it gives slightly near the stalk.",
-   "Strawberries, beans and bok choy: keep picking.",
+   "Rose cuttings: gentle tug-test now; resistance means roots.",
+   "Peach: pick as fruit softens near the stalk.",
+   "Avocado seeds: watch for the first root.",
    "Citrus: next feed in late February."
   ]
  }
