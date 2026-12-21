@@ -2713,7 +2713,7 @@
   "id": "2026-12-19",
   "weekOf": "2026-12-19",
   "generatedAt": "2026-12-18T18:45:00Z",
-  "weather": "Mild, 15–24°C · showers, windy Sun–Mon",
+  "weather": "Mild, 17–25°C · odd drizzle, Xmas fine",
   "headline": "Tie down for the wind, pick ripe fruit, plan Christmas watering.",
   "alerts": [
    {
@@ -2757,21 +2757,12 @@
     "action": "Pull them while small, roots and all."
    },
    {
-    "id": "wx",
-    "level": "risk",
-    "plantId": null,
-    "art": "lemon",
-    "title": "Windy Sunday and Monday",
-    "text": "Showers with gusty winds on Sunday 20 and Monday 21 Dec.",
-    "action": "Check ties on tomatoes, beans and bitter melon; move light pots and the rose cuttings somewhere sheltered."
-   },
-   {
     "id": "a11",
     "level": "risk",
     "plantId": "hydrangea",
     "title": "Water by feel, not by the clock",
-    "text": "Mild (15–24°C) with showers Saturday to Monday, about 3–5 mm a day; wind dries pots faster than you’d think.",
-    "action": "Finger-test 5 cm: showers rarely soak pots, so check seedlings, strawberries and small pots daily and water deeply when dry. Trees need nothing extra after Friday’s rain. Skip watering the day after a proper soak."
+    "text": "Mild to warm (17–25°C) through Christmas, with only light drizzle Christmas Eve and Boxing Day; drizzle won’t soak pots.",
+    "action": "Finger-test 5 cm and water deeply when dry: seedlings, strawberries and small pots daily; all pots on Christmas Day if it hits 25°C. Trees: a deep soak on Wednesday if the soil is dry 5 cm down."
    },
    {
     "id": "a8",
