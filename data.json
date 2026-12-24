@@ -2713,7 +2713,7 @@
   "id": "2026-12-19",
   "weekOf": "2026-12-19",
   "generatedAt": "2026-12-18T18:45:00Z",
-  "weather": "Mild, 17–25°C · odd drizzle, Xmas fine",
+  "weather": "Warm, 16–25°C · mostly fine, odd shower",
   "headline": "Tie down for the wind, pick ripe fruit, plan Christmas watering.",
   "alerts": [
    {
@@ -2761,8 +2761,8 @@
     "level": "risk",
     "plantId": "hydrangea",
     "title": "Water by feel, not by the clock",
-    "text": "Mild to warm (17–25°C) through Christmas, with only light drizzle Christmas Eve and Boxing Day; drizzle won’t soak pots.",
-    "action": "Finger-test 5 cm and water deeply when dry: seedlings, strawberries and small pots daily; all pots on Christmas Day if it hits 25°C. Trees: a deep soak on Wednesday if the soil is dry 5 cm down."
+    "text": "Warm (up to 25°C) and mostly fine through to Monday, with just isolated showers Sunday and Monday.",
+    "action": "Finger-test 5 cm and water deeply when dry: seedlings, strawberries and small pots daily; all pots on 25°C days. Trees: a deep soak this weekend if the soil is dry 5 cm down."
    },
    {
     "id": "a8",
