@@ -1,0 +1,684 @@
+{
+ "id": "2026-12-19",
+ "weekOf": "2026-12-19",
+ "generatedAt": "2026-12-18T18:45:00Z",
+ "weather": "Warm, 16–25°C · mostly fine, odd shower",
+ "headline": "Tie down for the wind, pick ripe fruit, plan Christmas watering.",
+ "alerts": [
+  {
+   "id": "a1",
+   "level": "issue",
+   "plantId": "apple",
+   "title": "Keep an eye on the apple tips",
+   "text": "Leaf roller and aphids were found on 26 Nov; they often come back on new growth.",
+   "action": "Snip any webbed clusters and hose the tips; soapy water for aphids if they return."
+  },
+  {
+   "id": "a2",
+   "level": "issue",
+   "plantId": "curry-leaf",
+   "title": "Curry leaf: scale and sooty mould",
+   "text": "Sap-suckers were causing black mould on the leaves.",
+   "action": "Soapy water under the leaves every 4–5 days, then prune by a third. No feed needed till mid-February."
+  },
+  {
+   "id": "a3",
+   "level": "issue",
+   "plantId": "dracaena",
+   "title": "Plants on the heat pump",
+   "text": "The corn plant, anthuriums, calathea and stromanthe crisp in its blast.",
+   "action": "Move them off the unit into bright shade."
+  },
+  {
+   "id": "a4",
+   "level": "issue",
+   "plantId": "coral-rose",
+   "title": "Black spot on the roses",
+   "text": "Spotted, yellowing leaves keep spreading spores, especially with drizzle about.",
+   "action": "Pick off spotted leaves, clear fallen ones and water at the base only."
+  },
+  {
+   "id": "a5",
+   "level": "issue",
+   "plantId": "yucca",
+   "title": "Weeds in the front bed and taro fence",
+   "text": "Weeds and the climbing vine grow fast in warm, damp weather.",
+   "action": "Pull them while small, roots and all."
+  },
+  {
+   "id": "a11",
+   "level": "risk",
+   "plantId": "hydrangea",
+   "title": "Water by feel, not by the clock",
+   "text": "Warm (up to 25°C) and mostly fine through to Monday, with just isolated showers Sunday and Monday.",
+   "action": "Finger-test 5 cm and water deeply when dry: seedlings, strawberries and small pots daily; all pots on 25°C days. Trees: a deep soak this weekend if the soil is dry 5 cm down."
+  },
+  {
+   "id": "a8",
+   "level": "risk",
+   "plantId": "feijoa",
+   "title": "Guava moth season",
+   "text": "Feijoa and guavas are setting fruit, and moths are flying.",
+   "action": "Keep the traps hanging; pick up and bin any fallen fruit so grubs don’t breed."
+  },
+  {
+   "id": "a12",
+   "level": "risk",
+   "plantId": "strawberry",
+   "title": "Christmas watering",
+   "text": "Pots dry out fast over a busy week or a few days away.",
+   "action": "If you’ll be out, group pots together in shade, give everything a deep soak the morning you leave, and ask a neighbour to check the small pots."
+  },
+  {
+   "id": "a9",
+   "level": "risk",
+   "plantId": "bromeliads",
+   "title": "Clivias in the sun",
+   "text": "They’re sun-scorched and the summer sun keeps getting stronger.",
+   "action": "Shade cloth over summer, or move potted ones into shade."
+  }
+ ],
+ "checkups": [
+  {
+   "plantId": "dracaena",
+   "why": "It was badly crisped on the heat pump; checking it’s recovering in its new spot.",
+   "shoot": "The whole plant, plus the newest leaves at the top."
+  },
+  {
+   "plantId": "rubber-plant",
+   "why": "Checking for new buds on the stems you trimmed.",
+   "shoot": "The top of the plant and one cut stem, close up."
+  },
+  {
+   "plantId": "coral-rose",
+   "why": "Black spot spreads in showery weather.",
+   "shoot": "Lower leaves, top and underside."
+  },
+  {
+   "plantId": "waterfall-lemon",
+   "why": "Seeing if the yellow leaves have greened up after the summer feed.",
+   "shoot": "A few of the yellowest leaves."
+  },
+  {
+   "plantId": "anthuriums",
+   "why": "Checking they’ve recovered since moving off the heat pump.",
+   "shoot": "Both plants, plus any brown-edged leaves."
+  }
+ ],
+ "tasks": [
+  {
+   "id": "w1",
+   "plantId": "bromeliads",
+   "section": "foliage",
+   "tag": "Shade",
+   "text": "Rig shade cloth or move pots of clivias out of the hot afternoon sun; snip off scorched leaves."
+  },
+  {
+   "id": "w2",
+   "plantId": "coral-rose",
+   "section": "flowers",
+   "tag": "Disease",
+   "text": "Pick off black-spot leaves and clear fallen ones; water at the base only."
+  },
+  {
+   "id": "w3",
+   "plantId": "coral-rose",
+   "section": "flowers",
+   "tag": "Deadhead",
+   "text": "Cut spent blooms back to the first full leaf."
+  },
+  {
+   "id": "w4",
+   "plantId": "curry-leaf",
+   "section": "herbs",
+   "tag": "Pests",
+   "text": "Spray soapy water under the leaves every 4–5 days (evening, pets inside till dry)."
+  },
+  {
+   "id": "w5",
+   "plantId": "curry-leaf",
+   "section": "herbs",
+   "tag": "Prune",
+   "text": "Once the bugs are under control, cut tall stems back by a third."
+  },
+  {
+   "id": "w6",
+   "plantId": "cuttings",
+   "section": "succulents",
+   "tag": "Water",
+   "text": "Light water when the mix is dry; shelter the pots from Sunday’s wind."
+  },
+  {
+   "id": "w7",
+   "plantId": "dracaena",
+   "section": "foliage",
+   "tag": "Move",
+   "text": "Move it off the heat pump into bright shade, and trim the scorched leaves."
+  },
+  {
+   "id": "w8",
+   "plantId": "front-bed-succulents",
+   "section": "succulents",
+   "tag": "Weed",
+   "text": "Pull weeds from between the sedum; no water unless bone dry."
+  },
+  {
+   "id": "w9",
+   "plantId": "golden-cane-palms",
+   "section": "palms",
+   "tag": "Water",
+   "text": "Shade-house pots dry fast: finger-test and water every 2–3 days."
+  },
+  {
+   "id": "w10",
+   "plantId": "hydrangea",
+   "section": "flowers",
+   "tag": "Water",
+   "text": "Pots: water every 1–2 days in dry spells, in the morning."
+  },
+  {
+   "id": "w11",
+   "plantId": "ice-plant",
+   "section": "flowers",
+   "tag": "Water",
+   "text": "Only water if bone dry."
+  },
+  {
+   "id": "w12",
+   "plantId": "jade-plant",
+   "section": "succulents",
+   "tag": "Weed",
+   "text": "Pull any grass that’s regrown in the pot."
+  },
+  {
+   "id": "w13",
+   "plantId": "lavender",
+   "section": "flowers",
+   "tag": "Trim",
+   "text": "Snip off spent flower heads to keep it flowering."
+  },
+  {
+   "id": "w14",
+   "plantId": "monstera",
+   "section": "foliage",
+   "tag": "Feed",
+   "text": "Liquid feed this week; it’s in full growth."
+  },
+  {
+   "id": "w15",
+   "plantId": "parlour-palm",
+   "section": "palms",
+   "tag": "Water",
+   "text": "Water when the top 3 cm is dry; wipe dust off the fronds."
+  },
+  {
+   "id": "w16",
+   "plantId": "peace-lily",
+   "section": "flowers",
+   "tag": "Water",
+   "text": "Water when the leaves just start to droop."
+  },
+  {
+   "id": "w17",
+   "plantId": "red-cordyline",
+   "section": "foliage",
+   "tag": "Tidy",
+   "text": "Trim off old brown lower leaves."
+  },
+  {
+   "id": "w18",
+   "plantId": "sago-palm",
+   "section": "palms",
+   "tag": "Weed",
+   "text": "Weed the pots (gloves on); leave soft new fronds alone."
+  },
+  {
+   "id": "w19",
+   "plantId": "strawberry",
+   "section": "fruit",
+   "tag": "Harvest",
+   "text": "Pick every 2 days once fully red; remove any that go soft or mouldy in the showers."
+  },
+  {
+   "id": "w20",
+   "plantId": "umbrella-tree",
+   "section": "foliage",
+   "tag": "Turn",
+   "text": "Turn the basket a quarter so it grows evenly."
+  },
+  {
+   "id": "w21",
+   "plantId": "chillies",
+   "section": "herbs",
+   "tag": "Feed",
+   "text": "Liquid feed now it’s flowering; check under leaves for aphids."
+  },
+  {
+   "id": "w22",
+   "plantId": "tomatoes",
+   "section": "herbs",
+   "tag": "Tie",
+   "text": "Tie in all new growth before Sunday’s wind; pinch out side shoots."
+  },
+  {
+   "id": "w23",
+   "plantId": "tomatoes",
+   "section": "herbs",
+   "tag": "Water",
+   "text": "Deep water at the base every 2–3 days."
+  },
+  {
+   "id": "w24",
+   "plantId": "eggplant",
+   "section": "herbs",
+   "tag": "Feed",
+   "text": "Liquid feed while it flowers."
+  },
+  {
+   "id": "w25",
+   "plantId": "silverbeet",
+   "section": "herbs",
+   "tag": "Harvest",
+   "text": "Pick the outer leaves; leave the middle to keep growing."
+  },
+  {
+   "id": "w26",
+   "plantId": "bok-choy",
+   "section": "herbs",
+   "tag": "Water",
+   "text": "Keep moist under the netting; harvest whole heads at 20–30 cm."
+  },
+  {
+   "id": "w27",
+   "plantId": "bele",
+   "section": "herbs",
+   "tag": "Water",
+   "text": "Keep it just moist; new leaves should be showing at the buds by now."
+  },
+  {
+   "id": "w28",
+   "plantId": "beans",
+   "section": "herbs",
+   "tag": "Train",
+   "text": "Check the vines are secure on the fence before Sunday’s wind; pick pods young."
+  },
+  {
+   "id": "w29",
+   "plantId": "bitter-melon",
+   "section": "herbs",
+   "tag": "Train",
+   "text": "Tie the vine firmly onto the trellis before Sunday; weed the pot."
+  },
+  {
+   "id": "w30",
+   "plantId": "taro",
+   "section": "herbs",
+   "tag": "Weed",
+   "text": "Pull the weed vine off the fence above the taro, roots and all."
+  },
+  {
+   "id": "w31",
+   "plantId": "basil",
+   "section": "herbs",
+   "tag": "Pinch",
+   "text": "Pinch out the tips and any flower buds."
+  },
+  {
+   "id": "w32",
+   "plantId": "mint",
+   "section": "herbs",
+   "tag": "Harvest",
+   "text": "Cut back by a third for fresh leaves."
+  },
+  {
+   "id": "w33",
+   "plantId": "rose-white",
+   "section": "flowers",
+   "tag": "Disease",
+   "text": "Pick off any black-spot leaves; deadhead spent blooms."
+  },
+  {
+   "id": "w34",
+   "plantId": "rose-pink",
+   "section": "flowers",
+   "tag": "Disease",
+   "text": "Pick off any black-spot leaves; deadhead spent blooms."
+  },
+  {
+   "id": "w35",
+   "plantId": "rose-orange",
+   "section": "flowers",
+   "tag": "Disease",
+   "text": "Pick off any black-spot leaves; deadhead spent blooms."
+  },
+  {
+   "id": "w36",
+   "plantId": "rose-peach",
+   "section": "flowers",
+   "tag": "Disease",
+   "text": "Pick off any black-spot leaves; deadhead spent blooms."
+  },
+  {
+   "id": "w37",
+   "plantId": "stargazer-lilies",
+   "section": "flowers",
+   "tag": "Water",
+   "text": "Stake tall stems before the wind; cut a few for Christmas."
+  },
+  {
+   "id": "w38",
+   "plantId": "gardenias",
+   "section": "flowers",
+   "tag": "Water",
+   "text": "Water at the base only; check new leaves are greening up."
+  },
+  {
+   "id": "w39",
+   "plantId": "hibiscus",
+   "section": "flowers",
+   "tag": "Tidy",
+   "text": "Deadhead spent flowers; water in dry spells."
+  },
+  {
+   "id": "w40",
+   "plantId": "mexican-heather",
+   "section": "flowers",
+   "tag": "Water",
+   "text": "Water in dry spells; no other care needed."
+  },
+  {
+   "id": "w41",
+   "plantId": "periwinkle",
+   "section": "flowers",
+   "tag": "Pinch",
+   "text": "Pinch the tips for bushier plants."
+  },
+  {
+   "id": "w42",
+   "plantId": "chrysanthemum",
+   "section": "flowers",
+   "tag": "Pinch",
+   "text": "Pinch the tips to keep it bushy."
+  },
+  {
+   "id": "w43",
+   "plantId": "moss-rose",
+   "section": "flowers",
+   "tag": "Water",
+   "text": "Only water if very dry."
+  },
+  {
+   "id": "w44",
+   "plantId": "anthuriums",
+   "section": "flowers",
+   "tag": "Move",
+   "text": "Move both off the heat pump into bright shade."
+  },
+  {
+   "id": "w45",
+   "plantId": "philodendron",
+   "section": "foliage",
+   "tag": "Tidy",
+   "text": "Remove yellow lower leaves."
+  },
+  {
+   "id": "w46",
+   "plantId": "rubber-plant",
+   "section": "foliage",
+   "tag": "Check",
+   "text": "Look for new buds on the cut stems; weed the base; no pruning."
+  },
+  {
+   "id": "w47",
+   "plantId": "weeping-figs",
+   "section": "foliage",
+   "tag": "Water",
+   "text": "Water when the top 3 cm is dry; don’t move them."
+  },
+  {
+   "id": "w48",
+   "plantId": "dragon-trees",
+   "section": "foliage",
+   "tag": "Tidy",
+   "text": "Trim brown leaf tips with clean scissors."
+  },
+  {
+   "id": "w49",
+   "plantId": "flax",
+   "section": "foliage",
+   "tag": "Tidy",
+   "text": "Pull out dead leaves from the base."
+  },
+  {
+   "id": "w50",
+   "plantId": "cabbage-trees",
+   "section": "foliage",
+   "tag": "Tidy",
+   "text": "Pull off the dead hanging leaves."
+  },
+  {
+   "id": "w51",
+   "plantId": "ferns",
+   "section": "foliage",
+   "tag": "Water",
+   "text": "Keep moist through the dry spell Sunday–Tuesday."
+  },
+  {
+   "id": "w52",
+   "plantId": "pittosporum",
+   "section": "foliage",
+   "tag": "Trim",
+   "text": "Light trim to keep it rounded."
+  },
+  {
+   "id": "w53",
+   "plantId": "breath-of-heaven",
+   "section": "foliage",
+   "tag": "Trim",
+   "text": "Light trim now flowering has finished."
+  },
+  {
+   "id": "w54",
+   "plantId": "bloodleaf",
+   "section": "foliage",
+   "tag": "Pinch",
+   "text": "Pinch the tips to keep it bushy."
+  },
+  {
+   "id": "w55",
+   "plantId": "calathea",
+   "section": "foliage",
+   "tag": "Move",
+   "text": "Move it off the heat pump into shade; keep moist."
+  },
+  {
+   "id": "w56",
+   "plantId": "stromanthe",
+   "section": "foliage",
+   "tag": "Move",
+   "text": "Move it off the heat pump into bright shade."
+  },
+  {
+   "id": "w57",
+   "plantId": "peperomia",
+   "section": "foliage",
+   "tag": "Water",
+   "text": "Let it dry out before watering."
+  },
+  {
+   "id": "w58",
+   "plantId": "tradescantia",
+   "section": "foliage",
+   "tag": "Pinch",
+   "text": "Pinch back leggy stems."
+  },
+  {
+   "id": "w59",
+   "plantId": "elephant-bush",
+   "section": "succulents",
+   "tag": "Water",
+   "text": "No water needed unless bone dry."
+  },
+  {
+   "id": "w60",
+   "plantId": "aloe",
+   "section": "succulents",
+   "tag": "Light",
+   "text": "Move into more sun to keep it compact; water only when bone dry."
+  },
+  {
+   "id": "w61",
+   "plantId": "ponytail-palm",
+   "section": "succulents",
+   "tag": "Light",
+   "text": "Move it into more sun; water only when bone dry."
+  },
+  {
+   "id": "w62",
+   "plantId": "cymbidium-orchids",
+   "section": "flowers",
+   "tag": "Feed",
+   "text": "Orchid food fortnightly; give more morning sun."
+  },
+  {
+   "id": "w63",
+   "plantId": "ixora",
+   "section": "flowers",
+   "tag": "Water",
+   "text": "Water when the top few cm is dry; keep out of the wind."
+  },
+  {
+   "id": "w64",
+   "plantId": "cast-iron-plant",
+   "section": "foliage",
+   "tag": "Tidy",
+   "text": "Remove tatty old leaves at the base."
+  },
+  {
+   "id": "w65",
+   "plantId": "croton",
+   "section": "foliage",
+   "tag": "Water",
+   "text": "Keep moist; it likes warmth."
+  },
+  {
+   "id": "w66",
+   "plantId": "yucca",
+   "section": "foliage",
+   "tag": "Weed",
+   "text": "Pull the sow thistle and dandelions around the base (mind the sharp tips)."
+  },
+  {
+   "id": "w67",
+   "plantId": "waterfall-lemon",
+   "section": "fruit",
+   "tag": "Water",
+   "text": "Fed for summer: next feed late February. Water deeply when the top 5 cm is dry."
+  },
+  {
+   "id": "w68",
+   "plantId": "waterfall-lemon",
+   "section": "fruit",
+   "tag": "Harvest",
+   "text": "Keep picking ripe lemons; prop any heavy branches."
+  },
+  {
+   "id": "w69",
+   "plantId": "orange",
+   "section": "fruit",
+   "tag": "Weed",
+   "text": "Fed for summer: next feed late February. Pull weeds from under the canopy."
+  },
+  {
+   "id": "w70",
+   "plantId": "orange",
+   "section": "fruit",
+   "tag": "Water",
+   "text": "Water deeply when the top 5 cm is dry so the young fruit holds."
+  },
+  {
+   "id": "w71",
+   "plantId": "mandarin",
+   "section": "fruit",
+   "tag": "Check",
+   "text": "Fed for summer: next feed late February. Leave the young fruit to grow."
+  },
+  {
+   "id": "w72",
+   "plantId": "mandarin",
+   "section": "fruit",
+   "tag": "Water",
+   "text": "Water deeply when dry while the new fruit sets."
+  },
+  {
+   "id": "w73",
+   "plantId": "peach",
+   "section": "fruit",
+   "tag": "Harvest",
+   "text": "Keep the net tucked in; start tasting once fruit gives slightly near the stalk."
+  },
+  {
+   "id": "w74",
+   "plantId": "peach",
+   "section": "fruit",
+   "tag": "Water",
+   "text": "Deep soak Sunday or Monday as the fruit swells."
+  },
+  {
+   "id": "w75",
+   "plantId": "feijoa",
+   "section": "fruit",
+   "tag": "Pests",
+   "text": "Hang a guava moth trap in the tree this week."
+  },
+  {
+   "id": "w76",
+   "plantId": "guava",
+   "section": "fruit",
+   "tag": "Pests",
+   "text": "Hang a guava moth trap once fruit starts to form."
+  },
+  {
+   "id": "w77",
+   "plantId": "cherry-guava-yellow",
+   "section": "fruit",
+   "tag": "Pests",
+   "text": "Hang a guava moth trap as fruit sets; water deeply when dry."
+  },
+  {
+   "id": "w78",
+   "plantId": "cherry-guava-red",
+   "section": "fruit",
+   "tag": "Water",
+   "text": "Water deeply while it flowers; guava moth trap as fruit sets."
+  },
+  {
+   "id": "w79",
+   "plantId": "pomegranate",
+   "section": "fruit",
+   "tag": "Water",
+   "text": "Deep soak early in the week while it flowers; weed the base."
+  },
+  {
+   "id": "w80",
+   "plantId": "apple",
+   "section": "fruit",
+   "tag": "Pests",
+   "text": "Check the tips for new webbing or aphids; snip and hose as needed."
+  },
+  {
+   "id": "w81",
+   "plantId": "apple",
+   "section": "fruit",
+   "tag": "Water",
+   "text": "Deep soak Sunday or Monday while the fruit grows."
+  }
+ ],
+ "nextTitle": "Christmas to New Year",
+ "next": [
+  "Rose cuttings: gentle tug-test now; resistance means roots.",
+  "Peach: pick as fruit softens near the stalk.",
+  "Avocado seeds: watch for the first root.",
+  "Citrus: next feed in late February."
+ ]
+}

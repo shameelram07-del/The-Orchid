@@ -2710,11 +2710,11 @@
   }
  ],
  "week": {
-  "id": "2026-12-19",
-  "weekOf": "2026-12-19",
-  "generatedAt": "2026-12-18T18:45:00Z",
-  "weather": "Warm, 16–25°C · mostly fine, odd shower",
-  "headline": "Tie down for the wind, pick ripe fruit, plan Christmas watering.",
+  "id": "2026-12-26",
+  "weekOf": "2026-12-26",
+  "generatedAt": "2026-12-25T18:45:00Z",
+  "weather": "Fine to Mon, showers Tue–Wed · hot NYE",
+  "headline": "Settled start, a little rain midweek, then a hot New Year’s Eve.",
   "alerts": [
    {
     "id": "a1",
@@ -2757,12 +2757,21 @@
     "action": "Pull them while small, roots and all."
    },
    {
+    "id": "wx",
+    "level": "risk",
+    "plantId": null,
+    "art": "lemon",
+    "title": "Hot New Year’s Eve",
+    "text": "Thursday 31 Dec looks hot, around 27°C and possibly up to 30°C.",
+    "action": "Water all pots deeply Wednesday evening; move the rose cuttings and seedlings into afternoon shade."
+   },
+   {
     "id": "a11",
     "level": "risk",
     "plantId": "hydrangea",
     "title": "Water by feel, not by the clock",
-    "text": "Warm (up to 25°C) and mostly fine through to Monday, with just isolated showers Sunday and Monday.",
-    "action": "Finger-test 5 cm and water deeply when dry: seedlings, strawberries and small pots daily; all pots on 25°C days. Trees: a deep soak this weekend if the soil is dry 5 cm down."
+    "text": "Fine and warm (up to 25°C) to Monday, light rain Tuesday–Wednesday, then hot (27°C+) on New Year’s Eve.",
+    "action": "Finger-test 5 cm and water deeply when dry: seedlings, strawberries and small pots daily; all pots on hot days. Trees: deep soak this weekend, and again before New Year’s Eve if the midweek rain is light."
    },
    {
     "id": "a8",
@@ -2776,9 +2785,9 @@
     "id": "a12",
     "level": "risk",
     "plantId": "strawberry",
-    "title": "Christmas watering",
-    "text": "Pots dry out fast over a busy week or a few days away.",
-    "action": "If you’ll be out, group pots together in shade, give everything a deep soak the morning you leave, and ask a neighbour to check the small pots."
+    "title": "Holiday watering",
+    "text": "Pots dry out fast over the holidays, especially with a hot New Year’s Eve.",
+    "action": "If you’ll be out, group pots together in shade, deep-soak everything the morning you leave, and ask someone to check the small pots."
    },
    {
     "id": "a9",
@@ -2796,24 +2805,24 @@
     "shoot": "The whole plant, plus the newest leaves at the top."
    },
    {
-    "plantId": "rubber-plant",
-    "why": "Checking for new buds on the stems you trimmed.",
-    "shoot": "The top of the plant and one cut stem, close up."
+    "plantId": "golden-cane-palms",
+    "why": "Shade-house pots dry fast in summer; checking for brown, crispy fronds.",
+    "shoot": "The whole clump and a close-up of any brown tips."
    },
    {
-    "plantId": "coral-rose",
-    "why": "Black spot spreads in showery weather.",
-    "shoot": "Lower leaves, top and underside."
+    "plantId": "curry-leaf",
+    "why": "Checking the scale and sooty mould are clearing.",
+    "shoot": "The underside of a few leaves and one stem, close up."
    },
    {
-    "plantId": "waterfall-lemon",
-    "why": "Seeing if the yellow leaves have greened up after the summer feed.",
-    "shoot": "A few of the yellowest leaves."
+    "plantId": "apple",
+    "why": "Leaf roller and aphids often come back on new summer growth.",
+    "shoot": "The newest shoot tips, close up."
    },
    {
-    "plantId": "anthuriums",
-    "why": "Checking they’ve recovered since moving off the heat pump.",
-    "shoot": "Both plants, plus any brown-edged leaves."
+    "plantId": "peach",
+    "why": "Fruit should be colouring now; checking for bird pecks or rot.",
+    "shoot": "A few fruit close up, and the net."
    }
   ],
   "tasks": [
@@ -2857,7 +2866,7 @@
     "plantId": "cuttings",
     "section": "succulents",
     "tag": "Water",
-    "text": "Light water when the mix is dry; shelter the pots from Sunday’s wind."
+    "text": "Light water when the mix is dry; shade them on hot New Year’s Eve."
    },
    {
     "id": "w7",
@@ -2969,7 +2978,7 @@
     "plantId": "tomatoes",
     "section": "herbs",
     "tag": "Tie",
-    "text": "Tie in all new growth before Sunday’s wind; pinch out side shoots."
+    "text": "Tie in new growth and pinch out side shoots; pick ripe fruit."
    },
    {
     "id": "w23",
@@ -3010,15 +3019,15 @@
     "id": "w28",
     "plantId": "beans",
     "section": "herbs",
-    "tag": "Train",
-    "text": "Check the vines are secure on the fence before Sunday’s wind; pick pods young."
+    "tag": "Harvest",
+    "text": "Pick pods young every couple of days to keep them coming."
    },
    {
     "id": "w29",
     "plantId": "bitter-melon",
     "section": "herbs",
     "tag": "Train",
-    "text": "Tie the vine firmly onto the trellis before Sunday; weed the pot."
+    "text": "Tie new growth onto the trellis; pick fruit while green and firm."
    },
    {
     "id": "w30",
@@ -3074,7 +3083,7 @@
     "plantId": "stargazer-lilies",
     "section": "flowers",
     "tag": "Water",
-    "text": "Stake tall stems before the wind; cut a few for Christmas."
+    "text": "Deadhead spent flowers; keep the soil moist in the heat."
    },
    {
     "id": "w38",
@@ -3172,7 +3181,7 @@
     "plantId": "ferns",
     "section": "foliage",
     "tag": "Water",
-    "text": "Keep moist through the dry spell Sunday–Tuesday."
+    "text": "Keep moist, especially before the hot New Year’s Eve."
    },
    {
     "id": "w52",
@@ -3256,7 +3265,7 @@
     "plantId": "ixora",
     "section": "flowers",
     "tag": "Water",
-    "text": "Water when the top few cm is dry; keep out of the wind."
+    "text": "Water when the top few cm is dry; extra drink before New Year’s Eve."
    },
    {
     "id": "w64",
@@ -3333,7 +3342,7 @@
     "plantId": "peach",
     "section": "fruit",
     "tag": "Water",
-    "text": "Deep soak Sunday or Monday as the fruit swells."
+    "text": "Deep soak this weekend as the fruit ripens."
    },
    {
     "id": "w75",
@@ -3382,13 +3391,13 @@
     "plantId": "apple",
     "section": "fruit",
     "tag": "Water",
-    "text": "Deep soak Sunday or Monday while the fruit grows."
+    "text": "Deep soak this weekend while the fruit grows."
    }
   ],
-  "nextTitle": "Christmas to New Year",
+  "nextTitle": "Into January",
   "next": [
-   "Rose cuttings: gentle tug-test now; resistance means roots.",
-   "Peach: pick as fruit softens near the stalk.",
+   "Rose cuttings: tug-test; potted ones with roots can come out of their bags.",
+   "Peach and strawberries: keep picking as they ripen.",
    "Avocado seeds: watch for the first root.",
    "Citrus: next feed in late February."
   ]
