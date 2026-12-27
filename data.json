@@ -2713,7 +2713,7 @@
   "id": "2026-12-26",
   "weekOf": "2026-12-26",
   "generatedAt": "2026-12-25T18:45:00Z",
-  "weather": "Fine to Mon, showers Tue–Wed · hot NYE",
+  "weather": "Warm, 21–27°C · rain Tue–Wed, NYE warm",
   "headline": "Settled start, a little rain midweek, then a hot New Year’s Eve.",
   "alerts": [
    {
@@ -2761,17 +2761,17 @@
     "level": "risk",
     "plantId": null,
     "art": "lemon",
-    "title": "Hot New Year’s Eve",
-    "text": "Thursday 31 Dec looks hot, around 27°C and possibly up to 30°C.",
-    "action": "Water all pots deeply Wednesday evening; move the rose cuttings and seedlings into afternoon shade."
+    "title": "Warm New Year’s Eve",
+    "text": "Forecasts disagree: Thursday 31 Dec could be anywhere from 23°C with drizzle to about 30°C and sunny.",
+    "action": "If Wednesday’s rain is light, water all pots Wednesday evening; keep the rose cuttings and seedlings in afternoon shade."
    },
    {
     "id": "a11",
     "level": "risk",
     "plantId": "hydrangea",
     "title": "Water by feel, not by the clock",
-    "text": "Fine and warm (up to 25°C) to Monday, light rain Tuesday–Wednesday, then hot (27°C+) on New Year’s Eve.",
-    "action": "Finger-test 5 cm and water deeply when dry: seedlings, strawberries and small pots daily; all pots on hot days. Trees: deep soak this weekend, and again before New Year’s Eve if the midweek rain is light."
+    "text": "Warm (21–27°C), with rain likely Tuesday and Wednesday (maybe 15 mm+ Wednesday), then a warm New Year’s Eve.",
+    "action": "Finger-test 5 cm and water deeply when dry: seedlings, strawberries and small pots daily until the rain arrives. Skip watering the day after a proper soak. Trees: no extra water needed if Wednesday’s rain comes."
    },
    {
     "id": "a8",
