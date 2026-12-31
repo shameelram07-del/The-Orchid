@@ -2713,7 +2713,7 @@
   "id": "2026-12-26",
   "weekOf": "2026-12-26",
   "generatedAt": "2026-12-25T18:45:00Z",
-  "weather": "Warm, 19–27°C · odd shower, breezy",
+  "weather": "Warm, 18–28°C · heavy rain Sat night",
   "headline": "Settled start, a little rain midweek, then a hot New Year’s Eve.",
   "alerts": [
    {
@@ -2757,12 +2757,21 @@
     "action": "Pull them while small, roots and all."
    },
    {
+    "id": "wx",
+    "level": "risk",
+    "plantId": null,
+    "art": "lemon",
+    "title": "Heavy rain Saturday night",
+    "text": "About 20 mm of heavy rain, possibly with thunderstorms, is forecast for Saturday evening 2 Jan.",
+    "action": "Tie up tomatoes, beans and bitter melon; move the rose cuttings and seedling pots under cover so they don’t waterlog; pick ripe peaches and strawberries before the rain."
+   },
+   {
     "id": "a11",
     "level": "risk",
     "plantId": "hydrangea",
     "title": "Water by feel, not by the clock",
-    "text": "Warm (26°C New Year’s Eve, 27°C Friday) with only isolated showers and a breeze after Wednesday’s rain; pots will dry out fast.",
-    "action": "Finger-test 5 cm and water deeply when dry: all pots on Thursday and Friday (25°C+), seedlings and strawberries daily. Trees are fine after Wednesday’s rain; check again Saturday."
+    "text": "Hot and humid today (up to 27–28°C) with a shower or two, then heavy rain Saturday evening (about 20 mm); cooler and settled Sunday–Monday.",
+    "action": "Today: water all pots deeply and the seedlings and strawberries. Saturday: skip watering unless pots are bone dry by midday. Sunday–Monday: no watering needed after the rain."
    },
    {
     "id": "a8",
