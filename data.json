@@ -2710,11 +2710,11 @@
   }
  ],
  "week": {
-  "id": "2026-12-26",
-  "weekOf": "2026-12-26",
-  "generatedAt": "2026-12-25T18:45:00Z",
-  "weather": "Warm, 18–28°C · heavy rain Sat night",
-  "headline": "Settled start, a little rain midweek, then a hot New Year’s Eve.",
+  "id": "2027-01-02",
+  "weekOf": "2027-01-02",
+  "generatedAt": "2027-01-01T18:45:00Z",
+  "weather": "Storms Sat night, then warm · 17–27°C",
+  "headline": "Heavy rain tonight, then warm and mostly fine; watch for fruit rot.",
   "alerts": [
    {
     "id": "a1",
@@ -2761,17 +2761,17 @@
     "level": "risk",
     "plantId": null,
     "art": "lemon",
-    "title": "Heavy rain Saturday night",
-    "text": "About 20 mm of heavy rain, possibly with thunderstorms, is forecast for Saturday evening 2 Jan.",
-    "action": "Tie up tomatoes, beans and bitter melon; move the rose cuttings and seedling pots under cover so they don’t waterlog; pick ripe peaches and strawberries before the rain."
+    "title": "Heavy rain and storms tonight",
+    "text": "About 20 mm of rain with possible thunderstorms Saturday evening 2 Jan, showers Sunday.",
+    "action": "Pick ripe peaches and strawberries now; tie up tomatoes, beans and bitter melon; move rose cuttings and seedling pots under cover."
    },
    {
     "id": "a11",
     "level": "risk",
     "plantId": "hydrangea",
     "title": "Water by feel, not by the clock",
-    "text": "Hot and humid today (up to 27–28°C) with a shower or two, then heavy rain Saturday evening (about 20 mm); cooler and settled Sunday–Monday.",
-    "action": "Today: water all pots deeply and the seedlings and strawberries. Saturday: skip watering unless pots are bone dry by midday. Sunday–Monday: no watering needed after the rain."
+    "text": "After tonight’s rain, warm (24–27°C) and mostly fine from Monday with the odd shower.",
+    "action": "No watering Sunday. From Monday, finger-test 5 cm: seedlings, strawberries and small pots daily; all pots on 25°C+ days. Trees: deep soak again late in the week if no more rain."
    },
    {
     "id": "a8",
@@ -2782,12 +2782,12 @@
     "action": "Keep the traps hanging; pick up and bin any fallen fruit so grubs don’t breed."
    },
    {
-    "id": "a12",
+    "id": "a13",
     "level": "risk",
-    "plantId": "strawberry",
-    "title": "Holiday watering",
-    "text": "Pots dry out fast over the holidays, especially with a hot New Year’s Eve.",
-    "action": "If you’ll be out, group pots together in shade, deep-soak everything the morning you leave, and ask someone to check the small pots."
+    "plantId": "peach",
+    "title": "Fruit rot after the rain",
+    "text": "Warm, humid weather after heavy rain is ideal for brown rot on peaches and mould on strawberries.",
+    "action": "Pick ripe fruit promptly, and remove and bin any soft, brown or mouldy fruit so it doesn’t spread."
    },
    {
     "id": "a9",
@@ -2805,24 +2805,24 @@
     "shoot": "The whole plant, plus the newest leaves at the top."
    },
    {
-    "plantId": "golden-cane-palms",
-    "why": "Shade-house pots dry fast in summer; checking for brown, crispy fronds.",
-    "shoot": "The whole clump and a close-up of any brown tips."
+    "plantId": "coral-rose",
+    "why": "Black spot spreads fast after heavy rain.",
+    "shoot": "Lower leaves, top and underside."
    },
    {
-    "plantId": "curry-leaf",
-    "why": "Checking the scale and sooty mould are clearing.",
-    "shoot": "The underside of a few leaves and one stem, close up."
+    "plantId": "gardenias",
+    "why": "Checking the yellow leaves have greened up after feeding.",
+    "shoot": "A few of the yellowest leaves, top and underside."
    },
    {
-    "plantId": "apple",
-    "why": "Leaf roller and aphids often come back on new summer growth.",
-    "shoot": "The newest shoot tips, close up."
+    "plantId": "bromeliads",
+    "why": "Checking the sun-scorched clivias now it’s high summer.",
+    "shoot": "The worst clump and where it sits in the afternoon."
    },
    {
-    "plantId": "peach",
-    "why": "Fruit should be colouring now; checking for bird pecks or rot.",
-    "shoot": "A few fruit close up, and the net."
+    "plantId": "rubber-plant",
+    "why": "Checking for new buds on the stems you trimmed.",
+    "shoot": "The top of the plant and one cut stem, close up."
    }
   ],
   "tasks": [
@@ -2866,7 +2866,7 @@
     "plantId": "cuttings",
     "section": "succulents",
     "tag": "Water",
-    "text": "Light water when the mix is dry; shade them on hot New Year’s Eve."
+    "text": "Move under cover before tonight’s rain so they don’t waterlog; tug-test gently."
    },
    {
     "id": "w7",
@@ -2957,7 +2957,7 @@
     "plantId": "strawberry",
     "section": "fruit",
     "tag": "Harvest",
-    "text": "Pick every 2 days once fully red; remove any that go soft or mouldy in the showers."
+    "text": "Pick everything ripe before tonight’s rain; remove any soft or mouldy fruit."
    },
    {
     "id": "w20",
@@ -2978,7 +2978,7 @@
     "plantId": "tomatoes",
     "section": "herbs",
     "tag": "Tie",
-    "text": "Tie in new growth and pinch out side shoots; pick ripe fruit."
+    "text": "Tie in new growth before tonight’s storms; pick ripe fruit so it doesn’t split."
    },
    {
     "id": "w23",
@@ -3181,7 +3181,7 @@
     "plantId": "ferns",
     "section": "foliage",
     "tag": "Water",
-    "text": "Keep moist, especially before the hot New Year’s Eve."
+    "text": "Keep moist once the warm days return midweek."
    },
    {
     "id": "w52",
@@ -3265,7 +3265,7 @@
     "plantId": "ixora",
     "section": "flowers",
     "tag": "Water",
-    "text": "Water when the top few cm is dry; extra drink before New Year’s Eve."
+    "text": "Water when the top few cm is dry; tip out any water sitting in the saucer after the rain."
    },
    {
     "id": "w64",
@@ -3341,8 +3341,8 @@
     "id": "w74",
     "plantId": "peach",
     "section": "fruit",
-    "tag": "Water",
-    "text": "Deep soak this weekend as the fruit ripens."
+    "tag": "Harvest",
+    "text": "Pick ripe fruit before tonight’s rain; bin any with brown rot."
    },
    {
     "id": "w75",
@@ -3391,14 +3391,14 @@
     "plantId": "apple",
     "section": "fruit",
     "tag": "Water",
-    "text": "Deep soak this weekend while the fruit grows."
+    "text": "No water needed after the rain; deep soak late in the week if it stays dry."
    }
   ],
-  "nextTitle": "Into January",
+  "nextTitle": "Mid-January",
   "next": [
-   "Rose cuttings: tug-test; potted ones with roots can come out of their bags.",
-   "Peach and strawberries: keep picking as they ripen.",
-   "Avocado seeds: watch for the first root.",
+   "Rose cuttings: rooted ones can come out of their bags and go into bigger pots.",
+   "Peach and strawberries: keep picking and binning any rotten fruit.",
+   "Avocado seeds: roots should show soon.",
    "Citrus: next feed in late February."
   ]
  }
